@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'">
+  <title>Pruebas · Entrenador Noni</title>
+  <style>
+    body { font: 14px/1.4 system-ui, sans-serif; margin: 16px; background: #0d0f14; color: #eef1f7; }
+    .ok { color: #34d399; } .fail { color: #f87171; } h2 { margin-top: 1.4em; }
+    li { margin: 3px 0; } pre { white-space: pre-wrap; color: #fbbf24; margin: 2px 0 6px 16px; }
+    #sum { font-size: 1.2rem; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <h1>Pruebas automáticas de los motores</h1>
+  <p>Se ejecutan en el navegador, sobre datos sintéticos en memoria (no tocan tus datos guardados).</p>
+  <div id="sum">Ejecutando…</div>
+  <div id="out"></div>
+  <script type="module" src="tests.js"></script>
+</body>
+</html>
