@@ -34,7 +34,7 @@ Se puede hacer todo desde el navegador, sin instalar nada. Necesitás tu cuenta 
 5. Esperá 1-2 minutos. GitHub muestra la dirección, con la forma `https://TU-USUARIO.github.io/entrenador/`.
 6. Abrila en la computadora para comprobar que carga. Si querés, abrí también `.../tests/index.html`: tiene que decir «67 de 67 pruebas superadas».
 
-> Esta guía no incluye una URL real: la app todavía **no está publicada**. Publicarla es un paso tuyo, o mío si me lo pedís explícitamente.
+> **Publicada el 16/12/2026** en https://nonirivarola-alt.github.io/entrenador/ (repositorio público `nonirivarola-alt/entrenador`). Los pasos de arriba sirven para volver a publicarla o para subir actualizaciones.
 
 ### Alternativas también gratuitas
 
