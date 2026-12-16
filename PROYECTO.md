@@ -13,7 +13,7 @@
 | 5. PWA: offline, IndexedDB, autoguardado, recuperación, export/import, migraciones | ✔ |
 | 6. Pruebas automáticas (67/67) y manuales en el navegador | ✔ |
 | 7. Documentación y auditoría | ✔ |
-| 8. Publicación en HTTPS | **Pendiente: requiere tu autorización** (ver [docs/INSTALACION.md](docs/INSTALACION.md)) |
+| 8. Publicación en HTTPS | ✔ 16/12/2026: https://nonirivarola-alt.github.io/entrenador/ (GitHub Pages; 67/67 pruebas pasan en el sitio publicado) |
 | 9. Prueba en iPhone real | **Pendiente (tuya)** |
 
 ## Decisiones
