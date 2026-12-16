@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es-AR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; media-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#0d0f14">
+  <meta name="description" content="Entrenador personal: rutina, progresión, deportes, salud lumbar y gasto energético. Funciona sin conexión; tus datos quedan en tu dispositivo.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Entrenador">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+  <title>Entrenador Noni</title>
+</head>
+<body>
+  <header id="top">
+    <button id="back" data-act="go-back" aria-label="Volver" hidden>‹</button>
+    <h1 id="title">Entrenador</h1>
+    <a id="ask" href="#/assistant" aria-label="Asistente">💬</a>
+  </header>
+  <div id="offline-badge" role="status">Sin conexión · todo funciona igual</div>
+  <main id="view" tabindex="-1">
+    <div id="splash"><div class="logo">N</div><p>Cargando…</p><noscript>Esta app necesita JavaScript.</noscript></div>
+  </main>
+  <div id="restbar" hidden></div>
+  <nav id="nav" aria-label="Navegación principal">
+    <a href="#/home" data-nav="home"><span>🏠</span>Inicio</a>
+    <a href="#/routine" data-nav="routine"><span>📋</span>Rutina</a>
+    <a href="#/workout" data-nav="workout" class="primary"><span>▶</span>Entrenar</a>
+    <a href="#/calendar" data-nav="calendar"><span>📅</span>Semana</a>
+    <a href="#/more" data-nav="more"><span>☰</span>Más</a>
+  </nav>
+  <div id="modal" hidden></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <div id="tip" hidden></div>
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>
